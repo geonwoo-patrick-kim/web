@@ -160,3 +160,21 @@ a:focus-visible { outline: 1px solid var(--blue); outline-offset: 4px; }
   .identity { padding-top: 0; }
   .bio { font-size: 15.9px; }
 }
+
+/* Explicit manuscript links and optional, concise research summaries. */
+.paper-link-label {
+  margin-left: 3px;
+  font-size: 13.5px;
+  color: var(--blue);
+  white-space: nowrap;
+}
+.paper-details { margin: 6px 0 0; font-size: 15.3px; }
+.paper-details summary { width: fit-content; color: var(--blue); cursor: pointer; }
+.paper-details summary:focus-visible { outline: 1px solid var(--blue); outline-offset: 3px; }
+.paper-details p, .paper-description {
+  margin: 5px 0 0;
+  max-width: 78ch;
+  font-size: 15.3px;
+  line-height: 1.48;
+  color: var(--muted);
+}

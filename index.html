@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Geonwoo Kim</title>
-  <meta name="description" content="Geonwoo Kim — econometrics, high-dimensional inference, measurement error, computational econometrics, and economic measurement with AI.">
+  <meta name="description" content="Geonwoo Kim — econometric theory, high-dimensional inference, measurement error, semiparametric efficiency, partial identification, and inference with AI-generated data.">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -22,11 +22,11 @@
 
         <div class="bio">
           <p>
-            I am an econometrician interested in how we can learn from and conduct valid inference
-            with noisy, high-dimensional, and algorithmically generated data. Currently, I am a
-            Research Professional in Econometric Theory at the University of Chicago working with
-            Azeem Shaikh and Kirill Ponomarev. I received a B.A. in Mathematics with Honors from
-            Grinnell College, where I was advised by Jeffrey Blanchard.
+            I am a Research Professional in Econometric Theory at the University of Chicago, working with
+            Azeem Shaikh and Kirill Ponomarev. My research interests include high-dimensional inference,
+            measurement error, semiparametric efficiency, partial identification, and econometric inference
+            with AI-generated data. I received a B.A. in Mathematics with Honors from Grinnell College,
+            where I was advised by Jeffrey Blanchard.
           </p>
         </div>
 
@@ -43,21 +43,33 @@
         <h2 class="section-heading" id="working-papers-heading">Working Papers</h2>
         <div class="section-body">
           <article class="paper">
-            <h3 class="paper-title"><a href="https://arxiv.org/pdf/2408.14671v2" target="_blank" rel="noopener noreferrer">Inference on Treatment Effects with Repeatedly Mismeasured High-Dimensional Controls</a></h3>
+            <h3 class="paper-title"><a href="https://arxiv.org/pdf/2408.14671v3" target="_blank" rel="noopener noreferrer">Double Machine Learning with Mismeasured High-Dimensional Controls <span class="paper-link-label">[PDF]</span></a></h3>
             <p class="paper-authors">with Suyong Song</p>
-            <p class="paper-status">Under review; presented at Midwest Econometrics Group 2024</p>
-          </article>
-          
-          <article class="paper">
-            <h3 class="paper-title"><a href="papers/denoised-partial-correlation.pdf" target="_blank" rel="noopener noreferrer">Denoised Partial Correlation for Conditional Independence Tests under Noisy Confounders</a></h3>
-            <p class="paper-authors">with Suyong Song and Jonathan Wells</p>
-            <p class="paper-status">Under revision.</p>
+            <p class="paper-status">Submitted to the <em>Journal of Econometrics</em>; presented at Midwest Econometrics Group 2024.</p>
+            <details class="paper-details">
+              <summary>Research summary</summary>
+              <p>We develop inference for treatment effects with mismeasured high-dimensional controls. Repeated measurements identify measurement-error covariance, and a corrected orthogonal score and influence-function adjustment account for measurement error and estimation of its covariance.</p>
+            </details>
           </article>
 
           <article class="paper">
-            <h3 class="paper-title"><a href="papers/sscgiht.pdf" target="_blank" rel="noopener noreferrer">Signal Space Conjugate Gradient Iterative Hard Thresholding</a></h3>
-            <p class="paper-authors">with Kate Bartz and Jeffrey Blanchard</p>
-            <p class="paper-status">Under review.</p>
+            <h3 class="paper-title">Denoised Partial Correlation for Conditional Independence Tests under Noisy Confounders</h3>
+            <p class="paper-authors">with Suyong Song and Jonathan Wells</p>
+            <p class="paper-status">Under revision.</p>
+            <details class="paper-details">
+              <summary>Research summary</summary>
+              <p>We develop permutation-based conditional independence tests under noisy confounders using random matrix methods and a rank-based empirical-risk procedure.</p>
+            </details>
+          </article>
+
+          <article class="paper">
+            <h3 class="paper-title"><a href="papers/sscgiht.pdf" target="_blank" rel="noopener noreferrer">Signal-Space Conjugate-Gradient Iterative Hard Thresholding for Sparse Recovery with Redundant Dictionaries <span class="paper-link-label">[PDF]</span></a></h3>
+            <p class="paper-authors">with Kathleen M. Bartz and Jeffrey D. Blanchard</p>
+            <p class="paper-status">Under review at <em>IEEE Transactions on Signal Processing</em>.</p>
+            <details class="paper-details">
+              <summary>Research summary</summary>
+              <p>We develop a signal-space conjugate-gradient hard-thresholding algorithm that restarts only when the selected subspace changes, rather than when its atom labels change. We establish geometric recovery guarantees under a dictionary-adapted restricted isometry condition with exact projection, stability under perturbations, and finite oracle convergence conditional on subspace lock-in in exact arithmetic.</p>
+            </details>
           </article>
         </div>
       </section>
@@ -66,7 +78,12 @@
         <h2 class="section-heading" id="work-in-progress-heading">Work in Progress</h2>
         <div class="section-body">
           <article class="paper">
-            <h3 class="paper-title"><a href="papers/ai-measurement.pdf" target="_blank" rel="noopener noreferrer">Inference After AI Measurement</a></h3>
+            <h3 class="paper-title">Transportable Dependence and the Validation of Regressions on Aggregated AI Labels</h3>
+            <p class="paper-description">Studies identification and inference in regressions on aggregated AI labels when within-unit measurement errors may be dependent, using limited human validation to learn about otherwise unobserved joint error moments.</p>
+          </article>
+          <article class="paper">
+            <h3 class="paper-title">Semiparametric Efficiency under Growing Propensity Score Complexity</h3>
+            <p class="paper-description">Studies when the semiparametric efficiency bound for average treatment effects remains uniformly attainable as propensity-score complexity grows, distinguishing root-<i>n</i> estimability from adaptive efficiency.</p>
           </article>
         </div>
       </section>
