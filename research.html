@@ -124,10 +124,20 @@ details[open] summary::before { content: "−"; }
  .home-site .site-nav { margin-bottom: 34px; }
 }
 @media print { .site { padding: 0; } }
+
+/* Reserve identical navigation geometry on every page and at every scroll height. */
+html { overflow-y: scroll; }
+@supports (scrollbar-gutter: stable) {
+  html { overflow-y: auto; scrollbar-gutter: stable; }
+}
+.site-nav a { display: inline-grid; justify-items: center; }
+.site-nav a > span, .site-nav a::after { grid-area: 1 / 1; }
+.site-nav a::after { content: attr(data-label); font-weight: 600; visibility: hidden; pointer-events: none; }
+@media print { html { overflow-y: visible; scrollbar-gutter: auto; } }
 </style>
 <link href="https://geonwoopatrick.kim/research.html" rel="canonical"/><meta content="Research | Geonwoo Kim" property="og:title"/><meta content="Working papers and work in progress by Geonwoo Kim in econometric theory and related fields." property="og:description"/><meta content="https://geonwoopatrick.kim/research.html" property="og:url"/><meta content="website" property="og:type"/></head>
 <body>
-<main class="site"><nav aria-label="Main navigation" class="site-nav"><a href="index.html">Home</a><a aria-current="page" href="research.html">Research</a><a aria-label="Curriculum Vitae (PDF)" href="CV.pdf">CV</a></nav>
+<main class="site"><nav aria-label="Main navigation" class="site-nav"><a href="index.html" data-label="Home"><span>Home</span></a><a aria-current="page" href="research.html" data-label="Research"><span>Research</span></a><a aria-label="Curriculum Vitae (PDF)" href="CV.pdf" data-label="CV"><span>CV</span></a></nav>
 <div aria-label="Research" class="research-sections">
 <section aria-labelledby="working-papers-heading" class="research-section" id="working-papers">
 <h2 class="section-heading" id="working-papers-heading">Working Papers</h2>
