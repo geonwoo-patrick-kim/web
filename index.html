@@ -11,85 +11,51 @@
 <style>
 :root {
   color-scheme: light;
-  --paper: #fff;
-  --ink: #202830;
-  --muted: #515b64;
-  --rule: #d9dfe3;
-  --accent: #204c72;
-  --focus: #204c72;
-  --serif: Georgia, 'Times New Roman', serif;
-  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --ink: #242625; --secondary: #585c5a; --line: #d9ddda; --accent: #24536e;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
 * { box-sizing: border-box; }
-html { background: var(--paper); }
-body { margin: 0; color: var(--ink); font: 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
-a { color: var(--accent); text-decoration: underline; text-decoration-color: #94a9ba; text-underline-offset: .2em; text-decoration-thickness: 1px; }
-a:hover { text-decoration-color: currentColor; }
-a:focus-visible, summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 1px; }
-.site { max-width: 920px; margin: 0 auto; padding: 65px 30px 66px; }
-.intro-grid { display: grid; grid-template-columns: 260px minmax(0,1fr); gap: 40px; align-items: start; padding-bottom: 36px; }
-.identity { min-width: 0; }
-.name { font: 400 40px/1.12 var(--serif); letter-spacing: -.035em; margin: 0 0 9px; }
-.hangul { font: 400 18px/1.2 var(--sans); letter-spacing: 0; color: var(--muted); margin-left: 9px; white-space: nowrap; }
-.name-meta { color: var(--muted); font-size: 13px; margin: 0 0 20px; line-height: 1.5; }
-.bio { max-width: 65ch; }
-.bio p { margin: 0; }
-.profile-links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; font-weight: 600; margin-top: 18px; }
-.portrait-side { margin: 5px 0 0; }
+html { background: #fff; }
+body { margin: 0; color: var(--ink); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+.site { max-width: 1216px; margin: 0 auto; padding: 76px 48px 88px; display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); column-gap: 80px; align-items: start; }
+.intro-grid, .identity, .research-sections, .section-body, .paper { min-width: 0; }
+.portrait-side { margin: 0 0 23px; }
 .portrait-side img { display: block; width: 100%; height: auto; }
-.research-section { display: grid; grid-template-columns: 156px minmax(0,1fr); column-gap: 30px; padding: 27px 0 30px; border-top: 1px solid var(--rule); }
-.research-section:last-child { border-bottom: 1px solid var(--rule); }
-.section-heading { margin: 3px 0 0; font: 650 12px/1.4 var(--sans); letter-spacing: .105em; text-transform: uppercase; color: var(--muted); }
-.section-body { min-width: 0; }
-.paper + .paper { margin-top: 23px; }
-.paper-title { font: 400 19px/1.36 var(--serif); letter-spacing: -.01em; margin: 0 0 5px; overflow-wrap: break-word; }
-.paper-authors, .paper-status { font: 14px/1.5 var(--sans); color: var(--muted); margin: 2px 0 0; }
-.paper-actions { position: relative; margin-top: 6px; font: 13.5px/1.6 var(--sans); }
-.paper-actions > a { position: absolute; top: 0; left: 0; font-weight: 500; }
-.paper-details { margin: 5px 0 0; font: 13.5px/1.6 var(--sans); min-width: 0; }
+.name { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; row-gap: 3px; font-size: 28px; font-weight: 500; letter-spacing: -.035em; line-height: 1.25; margin: 0; }
+.hangul { color: #4e5350; font-family: var(--sans); font-size: 23px; font-weight: 400; letter-spacing: -.025em; white-space: nowrap; }
+.name-meta { font-size: 13px; line-height: 1.6; color: var(--secondary); margin: 8px 0 0; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 5px 20px; margin: 16px 0 0; font-size: 14px; }
+a, summary { color: var(--accent); text-decoration: none; }
+a:hover, summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.bio { margin: -4px 0 36px; }
+.bio p { margin: 0; font-size: 16.5px; line-height: 1.7; max-width: 69ch; }
+.bio p + p { margin-top: 11px; }
+.research-section + .research-section { margin-top: 37px; }
+.section-heading { margin: 0 0 21px; padding-bottom: 11px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.4; font-weight: 600; letter-spacing: -.02em; }
+.paper-title { font-size: 21px; font-weight: 500; letter-spacing: -.024em; line-height: 1.35; margin: 0 0 6px; overflow-wrap: anywhere; }
+.paper + .paper { margin-top: 25px; }
+.paper-authors, .paper-status { margin: 0; color: var(--secondary); font-size: 14px; line-height: 1.55; }
+.paper-status { margin-top: 1px; }
+.paper-actions { position: relative; margin-top: 6px; }
+.paper-actions.has-pdf > a { position: absolute; top: 0; left: 0; }
+.paper-actions a, summary { font-size: 14px; line-height: 1.65; padding: 2px 0; }
+.paper-details { margin-top: 6px; min-width: 0; }
 .paper-actions .paper-details { margin: 0; }
-.paper-actions .paper-details summary { margin-left: 49px; }
-.paper-details summary { cursor: pointer; color: var(--accent); width: fit-content; font-weight: 500; }
-.paper-details summary:hover { text-decoration: underline; text-underline-offset: .2em; }
-.paper-details summary::marker { font-size: .8em; }
-.paper-details p { margin: 10px 0 0; border-left: 2px solid var(--rule); padding: 1px 0 1px 15px; color: var(--ink); font: 15px/1.72 var(--sans); overflow-wrap: break-word; }
-
-#work-in-progress .paper + .paper { margin-top: 17px; }
-#work-in-progress .paper-title { margin-bottom: 0; }
-@media (max-width: 720px) {
-  .site { padding: 42px 24px 45px; }
-  .intro-grid { grid-template-columns: 190px minmax(0,1fr); gap: 25px; padding-bottom: 28px; }
-  .name { font-size: 34px; }
-  .hangul { font-size: 16px; }
-  .research-section { grid-template-columns: 1fr; gap: 16px; padding: 22px 0 26px; }
-  .section-heading { margin: 0; }
-}
-@media (max-width: 490px) {
-  .site { padding: 28px 20px 38px; }
-  .intro-grid { grid-template-columns: minmax(0,1fr); gap: 15px; }
-  .portrait-side { grid-row: 1; width: 170px; margin: 0; }
-  .name { font-size: 34px; }
-  .name-meta { margin-bottom: 14px; }
-  .bio { font-size: 15.5px; }
-  .paper-title { font-size: 18px; }
-  .paper + .paper { margin-top: 21px; }
-  .paper-details p { font-size: 14.5px; }
-}
-@media print {
-  .site { max-width: none; padding: 0; }
-  .intro-grid { grid-template-columns: 140px minmax(0,1fr); }
-  .research-section { display: block; }
-  .section-heading { margin-bottom: 12px; }
-  .paper { break-inside: avoid; }
-  a { color: inherit; }
-}
-
-.paper-title, .bio, .name { overflow-wrap: anywhere; }
-img { max-width: 100%; }
-@media (max-width: 360px) { .name { font-size: 30px; } .site { padding-left: 16px; padding-right: 16px; } }
-
+.paper-actions .paper-details summary { margin-left: 48px; }
+summary { cursor: pointer; display: list-item; list-style: none; width: fit-content; }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+"; display: inline-block; width: 15px; }
+details[open] summary::before { content: "−"; }
+.paper-details p { margin: 12px 0 0; padding: 0 0 0 16px; border-left: 1px solid var(--line); font-size: 15px; line-height: 1.72; max-width: 72ch; overflow-wrap: anywhere; }
+#work-in-progress .paper-title { font-size: 20px; }
+#work-in-progress .paper + .paper { margin-top: 20px; }
+@media(max-width: 1050px) { .site { padding: 52px 36px 64px; grid-template-columns: minmax(0, 285px) minmax(0, 1fr); gap: 48px; } .name { font-size: 27px; } .hangul { font-size: 22px; } .paper-title { font-size: 20px; } }
+@media(max-width: 760px) { .site { display: block; max-width: 640px; padding: 32px 24px 56px; } .portrait-side { max-width: 330px; margin-bottom: 21px; } .name { font-size: 28px; } .research-sections { margin-top: 35px; } .bio { margin: 0 0 30px; } .bio p { font-size: 16px; } .paper-title { font-size: 20px; } }
+@media(max-width: 360px) { .site { padding-inline: 20px; } .name { font-size: 26px; } .hangul { font-size: 21px; } }
+@media print { .site { display:block; padding: 0; } .portrait-side { width: 130px; } .research-sections { margin-top: 24px; } .paper { break-inside: avoid; } }
 </style>
-<link href="https://geonwoopatrick.kim/" rel="canonical"/><meta content="Geonwoo Kim | Econometric Theory" property="og:title"/><meta content="Geonwoo Kim, Research Professional in Econometric Theory at the University of Chicago. Research in econometric theory, high-dimensional inference, and measurement error." property="og:description"/><meta content="https://geonwoopatrick.kim/" property="og:url"/><meta content="website" property="og:type"/></head>
+<link href="https://geonwoopatrick.kim/" rel="canonical"/><meta content="Geonwoo Kim | Econometric Theory" property="og:title"/><meta content="Geonwoo Kim, Research Professional in Econometric Theory at the University of Chicago. Research in econometric theory, high-dimensional inference, and measurement error." property="og:description"/><meta content="https://geonwoopatrick.kim/" property="og:url"/><meta content="website" property="og:type"/><link href="https://geonwoopatrick.kim/" rel="canonical"/></head>
 <body>
 <main class="site">
 <section aria-labelledby="name" class="intro-grid">
@@ -99,17 +65,16 @@ img { max-width: 100%; }
 <div class="identity">
 <h1 class="name" id="name">Geonwoo Kim <span class="hangul" lang="ko">김건우</span></h1>
 <p class="name-meta">Pronounced “guhn-woo” · Preferred name: Patrick</p>
-<div class="bio">
-<p>I am a Research Professional in Econometric Theory at the University of Chicago, working with Azeem Shaikh and Kirill Ponomarev. My research interests include high-dimensional inference, measurement error, partial identification, and inference with unstructured data. I received a B.A. in Mathematics with Honors from Grinnell College, where I was advised by Jeffrey Blanchard.</p>
-</div>
 <nav aria-label="Profile links" class="profile-links">
-<a aria-label="Curriculum Vitae (PDF)" href="Geonwoo_Kim_CV.pdf">Curriculum Vitae</a>
+<a aria-label="Curriculum Vitae (PDF)" href="Geonwoo_Kim_CV.pdf">CV</a>
 <a href="https://scholar.google.com/citations?user=D4guqJoAAAAJ">Google Scholar</a>
 <a href="mailto:kimgeonwoo@uchicago.edu">Email</a>
 </nav>
 </div>
 </section>
-<div aria-label="Research" class="research-sections">
+<div aria-label="Biography and research" class="research-sections"><div class="bio">
+<p>I am a Research Professional in Econometric Theory at the University of Chicago, working with Azeem Shaikh and Kirill Ponomarev. My research interests include high-dimensional inference, measurement error, partial identification, and inference with unstructured data.</p>
+<p>I received a B.A. in Mathematics with Honors from Grinnell College, where I was advised by Jeffrey Blanchard.</p></div>
 <section aria-labelledby="working-papers-heading" class="research-section" id="working-papers">
 <h2 class="section-heading" id="working-papers-heading">Working Papers</h2>
 <div class="section-body">
@@ -117,7 +82,7 @@ img { max-width: 100%; }
 <h3 class="paper-title">Double Machine Learning with Mismeasured High-Dimensional Controls</h3>
 <p class="paper-authors">with Suyong Song</p>
 <p class="paper-status">Under review at <em>Journal of Econometrics</em>.</p>
-<div class="paper-actions"><a aria-label="PDF: Double Machine Learning with Mismeasured High-Dimensional Controls" href="https://arxiv.org/pdf/2408.14671">PDF</a><details class="paper-details">
+<div class="paper-actions has-pdf"><a aria-label="PDF: Double Machine Learning with Mismeasured High-Dimensional Controls" href="https://arxiv.org/pdf/2408.14671">PDF</a><details class="paper-details with-pdf">
 <summary>Abstract</summary>
 <p>We develop inference on a treatment coefficient in a partially linear model whose nuisance functions are approximately linear in high-dimensional controls observed only through <i>K</i> ≥ 2 repeated, error-prone measurements. Averaging the measurements leaves a nonvanishing error that can shift the double machine learning (DML) moment by a bilinear form in the nuisance coefficients and the error covariance, a bias that better first stages cannot remove. Within-unit contrasts identify this covariance, including correlations across controls. CORE-DML recalibrates each cross-fitted score with the unit’s own covariance contribution. The score averages residual products from distinct measurements and carries covariance-estimation uncertainty into the standard error. It is centered and Neyman orthogonal for affine nuisances. Under approximate sparsity and generic rate conditions on linear first stages, verified for a corrected Lasso, the estimator is uniformly asymptotically linear and its confidence intervals are uniformly valid. Simulations and repeated lottery valuations from the Caltech Cohort Study illustrate the method.</p>
 </details></div></article>
@@ -130,7 +95,7 @@ img { max-width: 100%; }
 <h3 class="paper-title">Signal-Space Conjugate-Gradient Iterative Hard Thresholding for Sparse Recovery with Redundant Dictionaries</h3>
 <p class="paper-authors">with Kathleen M. Bartz and Jeffrey D. Blanchard</p>
 <p class="paper-status">Under review at <em>IEEE Transactions on Signal Processing</em>.</p>
-<div class="paper-actions"><a aria-label="PDF: Signal-Space Conjugate-Gradient Iterative Hard Thresholding for Sparse Recovery with Redundant Dictionaries" href="papers/sscgiht.pdf">PDF</a><details class="paper-details">
+<div class="paper-actions has-pdf"><a aria-label="PDF: Signal-Space Conjugate-Gradient Iterative Hard Thresholding for Sparse Recovery with Redundant Dictionaries" href="papers/sscgiht.pdf">PDF</a><details class="paper-details with-pdf">
 <summary>Abstract</summary>
 <p>With a redundant dictionary, sparse signals form a union of subspaces, coefficients may be nonunique, and exact projection onto this model is NP-hard in general. We propose signal-space conjugate-gradient iterative hard thresholding (SSCGIHT), which retains its conjugate-gradient direction until the projector onto the selected subspace changes, so restarts do not depend on redundant atom labels. On a fixed subspace the iteration is linear conjugate gradient, and the Kantorovich inequality bounds its Fletcher–Reeves coefficient at second order in the dictionary-adapted restricted isometry constant. With exact projection, the error bound decays geometrically to a noise-proportional floor when the order-3<i>k</i> constant is below 0.1830, where <i>k</i> is the sparsity; the published condition for signal-space fast iterative hard thresholding (SSFIHT) bounds the order-4<i>k</i> constant by 0.093. We also prove error bounds under total perturbations, finite subspace identification under a low-noise separation condition, and exact-arithmetic termination at the restricted oracle least-squares estimate after subspace lock-in. In noiseless phase-transition experiments with a fourfold overcomplete Fourier dictionary, well-separated supports, orthogonal-matching-pursuit projections, and a 100-iteration budget, the 50% recovery boundary of SSCGIHT is on average 18.2% (Gaussian coefficients) and 10.4% (Rademacher coefficients) higher than that of SSFIHT. For Gaussian coefficients it also exceeds the boundaries of signal-space compressive sampling matching pursuit (SSCoSaMP) and signal-space subspace pursuit at all 12 measurement ratios; for Rademacher coefficients SSCoSaMP is higher at four of the 12. Under noise and operator perturbations, SSCGIHT matches the accuracy of SSFIHT except for a perturbed multibasis dictionary and makes about 2.6 times fewer atom selections.</p>
 </details></div></article>
