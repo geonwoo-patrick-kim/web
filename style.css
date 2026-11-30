@@ -53,11 +53,9 @@ details[open] summary::before { content: "−"; }
 .paper-details p { margin: 3px 0 0; padding: 0 0 0 16px; border-left: 1px solid var(--line); font-size: 16px; line-height: 1.65; max-width: 72ch; overflow-wrap: anywhere; }
 /* Keep the expanded text aligned with its paper, not with the inline action. */
 .paper-actions .paper-details p { margin-left: -56px; }
-/* Align the name optically with the portrait; keep the biography in natural flow. */
+/* Center the natural-height text block beside the portrait. */
 @media screen and (min-width: 961px) {
- .intro-grid { align-items: start; }
- .intro-grid .identity { align-self: start; }
- .intro-grid .name { margin-top: -8px; }
+ .intro-grid .identity { align-self: center; }
 }
 @media (max-width: 1100px) {
  .intro-grid { grid-template-columns: minmax(0,clamp(260px,33vw,380px)) minmax(0,1fr); gap: clamp(30px,4.5vw,54px); }
