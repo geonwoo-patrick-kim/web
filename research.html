@@ -25,9 +25,16 @@
 <p>We develop inference on a treatment coefficient in a partially linear model whose nuisance functions are approximately linear in high-dimensional controls observed only through <i>K</i> ≥ 2 repeated, error-prone measurements. Averaging the measurements leaves a nonvanishing error that can shift the double machine learning (DML) moment by a bilinear form in the nuisance coefficients and the error covariance, a bias that better first stages cannot remove. Within-unit contrasts identify this covariance, including correlations across controls. CORE-DML recalibrates each cross-fitted score with the unit’s own covariance contribution. The score averages residual products from distinct measurements and carries covariance-estimation uncertainty into the standard error. It is centered and Neyman orthogonal for affine nuisances. Under approximate sparsity and generic rate conditions on linear first stages, verified for a corrected Lasso, the estimator is uniformly asymptotically linear and its confidence intervals are uniformly valid. Simulations and repeated lottery valuations from the Caltech Cohort Study illustrate the method.</p>
 </details></div></article>
 <article class="paper">
-<h3 class="paper-title">Denoised Partial Correlation for Conditional Independence Tests under Noisy Confounders</h3>
-<p class="paper-authors">with Suyong Song and Jonathan Wells</p>
-<p class="paper-status">Under revision.</p>
+  <h3 class="paper-title">Conditional Independence Testing with Weak Proxies</h3>
+  <p class="paper-authors">with Suyong Song and Jonathan Wells</p>
+  <div class="paper-actions has-pdf">
+    <a aria-label="PDF: Conditional Independence Testing with Weak Proxies"
+       href="papers/noisy-ci.pdf">PDF</a>
+    <details class="paper-details with-pdf">
+      <summary aria-label="Abstract: Conditional Independence Testing with Weak Proxies">Abstract</summary>
+      <p>Causal discovery and tests of instrument validity require testing conditional independence given a confounder that is often measured with error. We study the common design in which the confounder is measured twice with independent errors, as with replicate assays, two instruments, or test–retest measurements. Conditional independence is then a rank restriction on the covariance between two blocks, each pairing one variable with one measurement. A classical bound for tests of dimensionality shows that the smallest sample canonical correlation between the blocks, referred to the usual partial-correlation <i>t</i> distribution, gives a test whose size is at most its nominal level in finite samples under normality, uniformly in the nuisance parameters and however weak the proxies. In contrast, instrumental-variable and corrected-moment Wald tests have asymptotic size one over null models allowing arbitrarily weak proxies. No uniformly valid test has power exceeding its level against observationally indistinguishable alternatives when the proxies are uninformative. Under classical errors the test has the local power of the test that observes the confounder with an explicitly reduced sample size, and with exchangeable replicates it needs at most twice as many observations as the efficient test, which is not uniformly valid. Inside the PC algorithm each test has finite-sample level, and the algorithm is consistent under the stated assumptions. Simulations and an application to wage data illustrate the method.</p>
+    </details>
+  </div>
 </article>
 <article class="paper">
 <h3 class="paper-title">Signal Space Conjugate Gradient Iterative Hard Thresholding for Sparse Recovery with Redundant Dictionaries</h3>
